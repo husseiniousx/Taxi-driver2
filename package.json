@@ -1,0 +1,24 @@
+{
+  "name": "taxi-driver-website",
+  "version": "1.0.0",
+  "description": "Professional taxi driver website with booking system",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "dev": "live-server --port=3000 --open=/index.html --watch=.",
+    "serve": "http-server -p 3000 -o"
+  },
+  "keywords": [
+    "taxi",
+    "driver",
+    "website",
+    "booking"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "http-server": "^14.1.1"
+  }
+}
+
